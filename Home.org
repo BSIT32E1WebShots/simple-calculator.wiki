@@ -1,0 +1,65 @@
+* SIMPLE CALCULATOR
+
+#+END_QUOTE
+*Submitted by:* *Shanna Perdon & Aira Fugen*
+
+#+END_QUOTE
+ *Contact Information:* *1256-21@itmlyceumalabang.onmicrosoft.com                      
+                        /1094-21@itmlyceumalabang.onmicrosoft.com*
+#+END_QUOTE
+
+                   
+
+#+END_QUOTE
+ *Date: 4/5/2024*
+
+#+END_QUOTE
+* Introduction
+A simple calculator is a basic software designed to perform mathematical calculations efficiently and accurately. Its primary function is to perform arithmetic operations such as addition, subtraction, multiplication, and division, as well as more complex functions like square roots and percentages.
+
+#+END_QUOTE
+* Current process analysis
+It can do basic math problems such as addition, subtraction, multiplication and division.
+
+#+END_QUOTE
+* Proposed improvement
+•Implement basic arithmetic operations such as addition, subtraction, multiplication, and division. 
+
+•Handle edge cases and errors gracefully to provide accurate results and a smooth user experience. 
+
+•Validate user input to prevent errors and unexpected behavior. For instance, ensure that division 
+  by zero or invalid characters are handled appropriately. 
+
+•Provide feedback to users in case of invalid inputs or errors.
+
+
+#+END_QUOTE
+* Benefits & impact
+By offering users with a concise and simple calculator tool, they would be able to execute mathematical operations more efficiently. Users will spend less time manually performing computations. This increased efficiency leads into significant productivity gains, potentially saving dozens of work for people. One of the primary advantages of the calculator application is its capacity to reduce calculating errors. Users may trust the program's results since it has built-in validation tests and error handling features.
+
+
+#+END_QUOTE
+* Project plan & timeline
+a.) Day 1: Research and Conceptualization Investigate existing calculator applications and tools. Define the required functionalities and features for the calculator program. Design the user interface layout and interaction flow. 
+
+b.) Development (Days 2-3) Develop wireframes and prototypes for the calculator program's interface. Implement core calculation logic and algorithms. Create and integrate additional features such as memory functions or scientific calculations. Ensure compatibility across different devices and screen sizes. 
+
+c.) Testing and Quality Assurance (Day 4) Conduct comprehensive testing to identify and resolve any bugs or issues. Gather feedback from users to refine the user experience and address any usability concerns. Optimize performance and ensure smooth operation across various platforms and operating systems.
+
+#+END_QUOTE
+* Evaluation & risk ASSESSMENT
+*Error Rates:* Monitor error rates and user-reported issues to assess the program's reliability and effectiveness in delivering accurate calculations. 
+
+*Performance Metrics:* Measure the program's speed and responsiveness, including startup time, calculation speed, and resource usage, to ensure optimal performance. 
+
+*Technical Issues:* Risk of bugs, glitches, or compatibility issues that may affect program functionality.
+ 
+*User Experience:* Risk of poor user experience due to unintuitive design or usability issues.
+
+#+END_QUOTE
+* Conclusion
+In conclusion, calculators have significantly impacted the way we approach mathematical calculations, offering efficiency, accessibility, and innovation. However, their role in education and their limitations should be carefully considered to ensure that they are used effectively as tools for learning and problem-solving.
+
+
+
+
